@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Scroll geometry</title>
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="reduced-motion.css">
+</head>
+<body id="top">
+  <header class="masthead">
+    <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>Motion studies</a>
+    <nav aria-label="Scenes"><a href="#orbit">Orbit</a><a href="#tiles">Tiles</a></nav>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Scroll geometry</h1>
+      <p>Scroll down to move the shapes. Scroll back up to retrace their paths.
+        With reduced motion enabled, both shapes hold still.</p>
+    </div>
+    <section class="scene" id="orbit" data-scene aria-labelledby="orbit-title">
+      <div class="caption">
+        <h2 id="orbit-title">Orbit</h2>
+        <p>Follow the red dot as it turns around the center pin.</p>
+      </div>
+      <div class="field orbit-field" aria-hidden="true">
+        <div class="orbit" data-subject></div>
+        <span class="pin"></span>
+      </div>
+    </section>
+    <section class="scene" id="tiles" data-scene aria-labelledby="tiles-title">
+      <div class="caption">
+        <h2 id="tiles-title">Tiles</h2>
+        <p>Three tiles lean and slide together across the ruled line.</p>
+      </div>
+      <div class="field tile-field" aria-hidden="true">
+        <div class="track"></div>
+        <div class="tiles" data-subject><i></i><i></i><i></i></div>
+      </div>
+    </section>
+  </main>
+  <footer><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>

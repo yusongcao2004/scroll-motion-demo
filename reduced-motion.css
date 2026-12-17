@@ -1,0 +1,12 @@
+@media (prefers-reduced-motion: reduce) {
+  .orbit {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+  .tiles {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+}

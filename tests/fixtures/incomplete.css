@@ -1,0 +1,8 @@
+/* The tile scene was left out of this version on purpose. */
+@media (prefers-reduced-motion: reduce) {
+  .orbit {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+}
